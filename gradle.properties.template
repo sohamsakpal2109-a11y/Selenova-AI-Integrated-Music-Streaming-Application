@@ -1,0 +1,6 @@
+# Safe shared defaults are already in gradle.properties.
+# Put private Gradle properties in ~/.gradle/gradle.properties (outside the repo).
+# Optional: FLOW_NEURO_BASE_URL=https://your-authorized-service.example
+# FLOW_NEURO_API_KEY=
+# For signing use environment variables STORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD.
+# Never commit actual credentials, even in this template.

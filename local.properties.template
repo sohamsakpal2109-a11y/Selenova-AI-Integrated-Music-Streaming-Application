@@ -1,0 +1,13 @@
+# Copy to local.properties (ignored). Android Studio can generate sdk.dir.
+# Windows example: sdk.dir=C:/Users/YOUR_WINDOWS_USERNAME/AppData/Local/Android/Sdk
+# macOS example: sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
+# Linux example: sdk.dir=/home/YOUR_USERNAME/Android/Sdk
+sdk.dir=YOUR_ANDROID_SDK_PATH
+
+# Optional authorized credentials. Never commit real values.
+LASTFM_API_KEY=
+LASTFM_SECRET=
+GH_CLIENT_ID=
+GH_CLIENT_SECRET=
+INNERTUBE_API_KEY=
+PO_TOKEN_API_KEY=

@@ -1,0 +1,48 @@
+# Android / Gradle / IDE generated files
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+**/fftw-android/
+*.apk
+*.aab
+*.apks
+*.dex
+*.hprof
+*.log
+.DS_Store
+Thumbs.db
+
+# Local settings and private credentials
+local.properties
+**/local.properties
+**/google-services.json
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore/
+secrets.properties
+credentials.json
+service-account*.json
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+# Shared gradle.properties contains safe defaults only. Keep private values in user home.
+
+# Temporary / local output
+*.tmp
+*.bak
+__pycache__/
+# Gradle wrapper JAR and native source archive are intentional source dependencies.
